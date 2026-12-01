@@ -1,3 +1,5 @@
+"""Модуль приложения API."""
+
 import os
 
 from pathlib import Path
